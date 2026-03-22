@@ -1,0 +1,44 @@
+[
+    {
+        "produto": "Arroz",
+        "preco": 25.8,
+        "mercado": "Extra",
+        "quantidade": 2
+    },
+    {
+        "produto": "Arroz",
+        "preco": 24.85,
+        "mercado": "Assa\u00ed",
+        "quantidade": 2
+    },
+    {
+        "produto": "Feij\u00e3o",
+        "preco": 8.15,
+        "mercado": "Extra",
+        "quantidade": 2
+    },
+    {
+        "produto": "Feij\u00e3o",
+        "preco": 8.05,
+        "mercado": "Assa\u00ed",
+        "quantidade": 2
+    },
+    {
+        "produto": "Macarr\u00e3o",
+        "preco": 12.3,
+        "mercado": "Carrefour",
+        "quantidade": 3
+    },
+    {
+        "produto": "Macarr\u00e3o",
+        "preco": 12.1,
+        "mercado": "Mercad\u00e3o",
+        "quantidade": 3
+    },
+    {
+        "produto": "Feij\u00e3o",
+        "preco": 6.82,
+        "mercado": "Mercad\u00e3o",
+        "quantidade": 4
+    }
+]
